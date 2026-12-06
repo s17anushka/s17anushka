@@ -1,8 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFF,50:FF5C9A,100:FFC83D&height=230&section=header&text=Anushka%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20AI%20builder%20%C2%B7%20design-minded&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Anushka Singh"/>
+<sub>✦ &nbsp;˚ &nbsp;·&nbsp; ⋆ &nbsp;｡ &nbsp;✧ &nbsp;&nbsp; 🌙 &nbsp;&nbsp; ✧ &nbsp;｡ &nbsp;⋆ &nbsp;·&nbsp; ˚ &nbsp;✦</sub>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3200&pause=900&color=FF5C9A&center=true&vCenter=true&width=640&lines=I+build+AI+agents%2C+serverless+apps+and+real+products.;Ek+awaaz+mein+kaam+%E2%80%94+voice-first+tools+for+Bharat.;I+care+how+it+works+and+how+it+feels.)](https://github.com/s17anushka)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,45:2A2A72,100:7C5CFF&height=240&section=header&text=Anushka%20Singh&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20AI%20builder%20%C2%B7%20design-minded&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Anushka Singh"/>
+
+**⋆｡°✩ &nbsp; アヌシュカ・シン &nbsp; ✩°｡⋆**
+
+<sub>🌸 &nbsp;「 build it · ship it · make it beautiful 」&nbsp; 🌸</sub>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3200&pause=900&color=8EC5FF&center=true&vCenter=true&width=640&lines=I+build+AI+agents%2C+serverless+apps+and+real+products.;Ek+awaaz+mein+kaam+%E2%80%94+voice-first+tools+for+Bharat.;I+care+how+it+works+and+how+it+feels.)](https://github.com/s17anushka)
 
 <br/>
 
