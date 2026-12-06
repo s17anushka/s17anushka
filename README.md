@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1319&height=230&text=Anushka%20Singh&fontColor=E6EDF3&fontSize=64&fontAlign=14&fontAlignY=42&desc=Python%20%2F%20HTML%20%2F%20JavaScript&descColor=58A6FF&descSize=16&descAlign=14&descAlignY=64&stroke=1F2A37&strokeWidth=2" width="100%" alt="Anushka Singh"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1319&height=230&text=Anushka%20Singh&fontColor=E6EDF3&fontSize=54&fontAlign=50&fontAlignY=42&desc=Python%20%2F%20HTML%20%2F%20JavaScript&descColor=58A6FF&descSize=16&descAlign=50&descAlignY=64&stroke=1F2A37&strokeWidth=2" width="100%" alt="Anushka Singh"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Full-stack+engineer+%C2%B7+the+public+internet;Building+useful+things+and+sharing+the+work+in+public.)](https://git.io/typing-svg)
 
