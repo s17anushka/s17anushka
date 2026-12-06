@@ -46,12 +46,6 @@ I like problems where software meets real life, like a **voice-first job marketp
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=s17anushka&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=3DDC84&icon_color=FFC83D&text_color=C9D1D9&ring_color=3DDC84" height="165" alt="GitHub stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s17anushka&layout=compact&hide_border=true&bg_color=0B0F14&title_color=3DDC84&text_color=C9D1D9" height="165" alt="Top languages"/>
-
-<br/>
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=s17anushka&hide_border=true&background=0B0F14&ring=3DDC84&fire=FFC83D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3DDC84&sideLabels=2FA8F2&dates=8B949E&stroke=1F2A37)](https://git.io/streak-stats)
 
 🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩
