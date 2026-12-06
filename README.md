@@ -2,7 +2,18 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2200&pause=100000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=520&height=44&lines=ANUSHKA+SINGH" alt="Anushka Singh"/>
 
-<sub>Late-night commits and a shelf of languages I keep adding to.</sub>
+```text
+anushka@github:~$ whoami
+Anushka Singh · full-stack dev · AI builder · design-minded
+
+anushka@github:~$ cat now.txt
+▸ building    Milap, voice-first jobs for daily-wage workers
+▸ exploring   AI agents · MCP · serverless on AWS
+▸ looking     a first full-time role (full-stack / AI / backend)
+
+anushka@github:~$ ./hire_me --please
+[██████████] 100%  ready to start
+```
 
 <br/>
 
@@ -229,31 +240,22 @@ A tiny **domain-specific language** for automation, written so a non-engineer ca
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=251&height=34&lines=%3E+HOW+I+WORK_" alt="How I work"/>
 
-<table>
-<tr>
-<td width="33%" valign="top">
 
-**① Understand the person**
+```mermaid
+flowchart LR
+    A["👤 Understand<br/>the person"] --> B["🎨 Design<br/>the flow"]
+    B --> C["⚙️ Build<br/>it end to end"]
+    C --> D["🚀 Ship<br/>it live"]
+    D --> E["🔁 Learn<br/>and fix"]
+    E -.-> A
+    style A fill:#0B0F14,stroke:#3DDC84,color:#fff
+    style B fill:#0B0F14,stroke:#FFC83D,color:#fff
+    style C fill:#0B0F14,stroke:#2FA8F2,color:#fff
+    style D fill:#0B0F14,stroke:#3DDC84,color:#fff
+    style E fill:#0B0F14,stroke:#FFC83D,color:#fff
+```
 
-Start from who will use it. Milap exists because typing is a barrier, not a feature.
-
-</td>
-<td width="33%" valign="top">
-
-**② Design it, then build it**
-
-Sketch the flow, set the visual language, then ship working code, not a mockup.
-
-</td>
-<td width="33%" valign="top">
-
-**③ Make it hold up**
-
-Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather mine didn't.
-
-</td>
-</tr>
-</table>
+<sub>Milap exists because typing is a barrier, not a feature. Tripwire exists because fun demos break.</sub>
 
 <div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
@@ -273,6 +275,19 @@ Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather 
 
 <div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=280&height=34&lines=%3E+ACHIEVEMENTS_" alt="Achievements"/>
+
+| | Achievement | Unlocked by |
+| :-: | :-- | :-- |
+| 🏆 | **Hackathon regular** | CockroachDB × AWS, H0, Splunk Agentic Ops, the June Solstice Game Jam and the Hermes Agent Challenge |
+| 🏆 | **Zero oversells** | DropRush: one atomic DynamoDB write decides the winner |
+| 🏆 | **$0 stack** | Image Intelligence on the AWS free tier · Daily Digest with zero paid APIs |
+| 🏆 | **Bilingual by design** | Hindi, Hinglish and English interfaces in Milap and UttarCheck |
+| 🏆 | **Shipper** | 20+ public repositories, from a landing page to an MCP server |
+| 🔒 | **First full-time role** | *Locked.* Hint: you're reading the right README. |
+
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
+
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=221&height=34&lines=%3E+ACTIVITY_" alt="Activity"/>
 
 <div align="center">
@@ -288,6 +303,16 @@ Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather 
 
 [![Say hello](https://img.shields.io/badge/Say_hello-m9anushka%40gmail.com-3DDC84?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0F14)](mailto:m9anushka@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-2FA8F2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0F14)](https://linkedin.com/in/anushka-s-640662291)
+
+<details>
+<summary>👾 <b>Secret level</b> (click to open)</summary>
+<br/>
+
+I write and think in **Hindi, Hinglish and English**, and my first internships were in **content writing and graphic design**. That's why I care how things read and how they look, not just whether they run.
+
+Found this far? Then we should talk: [m9anushka@gmail.com](mailto:m9anushka@gmail.com)
+
+</details>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,100:3DDC84&height=100&section=footer" width="100%" alt=""/>
 
