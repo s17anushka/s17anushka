@@ -287,7 +287,6 @@ Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather 
 
 <br/>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=s17anushka&bg_color=0B0F14&color=C9D1D9&line=3DDC84&point=FFC83D&area=true&area_color=3DDC84&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <br/>
 
