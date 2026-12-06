@@ -1,28 +1,8 @@
 <div align="center">
 
-⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
-⬛🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
-⬛🟫🟦🟦🟫🟦🟨🟨🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
-⬛🟫🟦🟦🟫🟦🟨🟨🟫⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛🟥⬛🟨⬛🟥⬛🟨<br/>
-⬛🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛⬛⬛⬛⬜🟩🟩🟩⬛🟩🟩⬛⬛⬜⬛🟥🟦🟨🟩🟥🟦🟨<br/>
-⬛🟫⬜⬜🟫⬜⬜🟦🟫⬛⬛⬛⬛⬛⬜⬛🟩🟩🟩⬛🟩🟩🟩⬜⬛🟫🟫🟫🟫🟫🟫🟫<br/>
-⬛🟫🟦🟦🟫⬜🟦🟦🟫⬛⬛⬛⬛⬛⬜🟩🟩⬛🟩🟩⬛🟩⬛⬜⬛⬛⬛⬛⬛⬛⬛⬛<br/>
-⬛🟫⬛🟫🟫🟫🟫🟫🟫⬛🟨🟨🟨⬛⬜🟩⬛🟩🟩🟩⬛⬛🟩⬜⬛⬛🟨⬛🟦⬛🟨⬛<br/>
-⬛⬛🟩🟩⬛⬛⬛⬛⬛⬛⬛🟨⬛⬛⬜⬛🟩🟩⬛⬛🟩🟩⬛⬜⬛🟩🟨🟥🟦🟩🟨🟥<br/>
-⬛🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛🟨⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛🟫🟫🟫🟫🟫🟫🟫<br/>
-⬛⬛🟩⬛⬛⬛⬛⬛⬛⬛🟨🟨🟨⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛<br/>
-⬛🟧🟧🟧⬛⬛⬛⬛⬛🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛⬛<br/>
-⬛🟧🟧🟧⬛⬛⬛⬛⬛⬛🟫⬛🟧🟧⬛⬛⬛⬛⬛⬛🟧🟧⬛⬛⬛⬛⬛🟫⬛⬛⬛⬛<br/>
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟧🟧🟧🟧🟧🟧🟧🟧🟧🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
-🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
-
-<br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2200&pause=100000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=520&height=44&lines=ANUSHKA+SINGH" alt="Anushka Singh"/>
 
-<sub>Late-night commits, a cat under the desk, and a shelf of languages I keep adding to.</sub>
+<sub>Late-night commits and a shelf of languages I keep adding to.</sub>
 
 <br/>
 
