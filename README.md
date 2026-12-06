@@ -1,41 +1,56 @@
 <div align="center">
 
-<sub>✦ &nbsp;˚ &nbsp;·&nbsp; ⋆ &nbsp;｡ &nbsp;✧ &nbsp;&nbsp; 🌙 &nbsp;&nbsp; ✧ &nbsp;｡ &nbsp;⋆ &nbsp;·&nbsp; ˚ &nbsp;✦</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,45:2A2A72,100:7C5CFF&height=240&section=header&text=Anushka%20Singh&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20AI%20builder%20%C2%B7%20design-minded&descSize=18&descAlignY=60&animation=twinkling" width="100%" alt="Anushka Singh"/>
-
-**⋆｡°✩ &nbsp; アヌシュカ・シン &nbsp; ✩°｡⋆**
-
-<sub>🌸 &nbsp;「 build it · ship it · make it beautiful 」&nbsp; 🌸</sub>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3200&pause=900&color=8EC5FF&center=true&vCenter=true&width=640&lines=I+build+AI+agents%2C+serverless+apps+and+real+products.;Ek+awaaz+mein+kaam+%E2%80%94+voice-first+tools+for+Bharat.;I+care+how+it+works+and+how+it+feels.)](https://github.com/s17anushka)
+⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
+⬛🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
+⬛🟫🟦🟦🟫🟦🟨🟨🟫⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛<br/>
+⬛🟫🟦🟦🟫🟦🟨🟨🟫⬛⬛⬛⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛🟥⬛🟨⬛🟥⬛🟨<br/>
+⬛🟫🟫🟫🟫🟫🟫🟫🟫⬛⬛⬛⬛⬛⬜🟩🟩🟩⬛🟩🟩⬛⬛⬜⬛🟥🟦🟨🟩🟥🟦🟨<br/>
+⬛🟫⬜⬜🟫⬜⬜🟦🟫⬛⬛⬛⬛⬛⬜⬛🟩🟩🟩⬛🟩🟩🟩⬜⬛🟫🟫🟫🟫🟫🟫🟫<br/>
+⬛🟫🟦🟦🟫⬜🟦🟦🟫⬛⬛⬛⬛⬛⬜🟩🟩⬛🟩🟩⬛🟩⬛⬜⬛⬛⬛⬛⬛⬛⬛⬛<br/>
+⬛🟫⬛🟫🟫🟫🟫🟫🟫⬛🟨🟨🟨⬛⬜🟩⬛🟩🟩🟩⬛⬛🟩⬜⬛⬛🟨⬛🟦⬛🟨⬛<br/>
+⬛⬛🟩🟩⬛⬛⬛⬛⬛⬛⬛🟨⬛⬛⬜⬛🟩🟩⬛⬛🟩🟩⬛⬜⬛🟩🟨🟥🟦🟩🟨🟥<br/>
+⬛🟩🟩🟩⬛⬛⬛⬛⬛⬛⬛🟨⬛⬛⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬛🟫🟫🟫🟫🟫🟫🟫<br/>
+⬛⬛🟩⬛⬛⬛⬛⬛⬛⬛🟨🟨🟨⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛⬜⬜⬛⬛⬛⬛⬛<br/>
+⬛🟧🟧🟧⬛⬛⬛⬛⬛🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧⬛⬛⬛<br/>
+⬛🟧🟧🟧⬛⬛⬛⬛⬛⬛🟫⬛🟧🟧⬛⬛⬛⬛⬛⬛🟧🟧⬛⬛⬛⬛⬛🟫⬛⬛⬛⬛<br/>
+🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟧🟧🟧🟧🟧🟧🟧🟧🟧🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
+🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
+🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
+🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫🟫<br/>
 
 <br/>
 
-![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO_WORK-Full--stack_%C2%B7_AI_%C2%B7_Backend-12B3A0?style=for-the-badge&labelColor=0D1319)
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2200&pause=100000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=520&height=44&lines=ANUSHKA+SINGH" alt="Anushka Singh"/>
 
-[![Email](https://img.shields.io/badge/Email-m9anushka%40gmail.com-FF5C9A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1319)](mailto:m9anushka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anushka_Singh-2FA8F2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1319)](https://linkedin.com/in/anushka-s-640662291)
-[![GitHub](https://img.shields.io/badge/GitHub-s17anushka-7C5CFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1319)](https://github.com/s17anushka)
+<sub>Late-night commits, a cat under the desk, and a shelf of languages I keep adding to.</sub>
+
+<br/>
+
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2_OPEN_TO_WORK-Full--stack_%C2%B7_AI_%C2%B7_Backend-3DDC84?style=for-the-badge&labelColor=0B0F14)
+
+[![Email](https://img.shields.io/badge/Email-m9anushka%40gmail.com-FFC83D?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0F14)](mailto:m9anushka@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anushka_Singh-2FA8F2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0F14)](https://linkedin.com/in/anushka-s-640662291)
+[![GitHub](https://img.shields.io/badge/GitHub-s17anushka-3DDC84?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0F14)](https://github.com/s17anushka)
+
+🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩
 
 </div>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=177&height=34&lines=%3E+HELLO_" alt="Hello"/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-### 👋 Hello
+👾 **Anushka Singh**<br/>
+Full-stack developer · AI builder · design-minded
 
 I'm a **B.Tech CSE student at VIT Bhopal (class of 2027)** who builds things end to end: the idea, the interface, the backend and the deploy.
 
 I like problems where software meets real life, like a **voice-first job marketplace for daily-wage workers**, a **safety gate for AI agents**, or a **flash-sale engine that can never oversell**.
 
 </td>
-<td width="50%" valign="top">
-
-### 🎯 At a glance
+<td width="45%" valign="top">
 
 | | |
 | :-- | :-- |
@@ -49,9 +64,21 @@ I like problems where software meets real life, like a **voice-first job marketp
 </tr>
 </table>
 
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=s17anushka&show_icons=true&hide_border=true&bg_color=0B0F14&title_color=3DDC84&icon_color=FFC83D&text_color=C9D1D9&ring_color=3DDC84" height="165" alt="GitHub stats"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s17anushka&layout=compact&hide_border=true&bg_color=0B0F14&title_color=3DDC84&text_color=C9D1D9" height="165" alt="Top languages"/>
+
 <br/>
 
-## ✦ Featured work
+[![GitHub Streak](https://streak-stats.demolab.com?user=s17anushka&hide_border=true&background=0B0F14&ring=3DDC84&fire=FFC83D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3DDC84&sideLabels=2FA8F2&dates=8B949E&stroke=1F2A37)](https://git.io/streak-stats)
+
+🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩
+
+</div>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=221&height=34&lines=%3E+PROJECTS_" alt="Projects"/>
 
 <sub>Six projects I'd want you to open first. Most are live, so you can click through.</sub>
 
@@ -124,9 +151,9 @@ Turns a natural-language question into an SPL query, runs it through the **Splun
 </tr>
 </table>
 
-<br/>
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
-## ✦ Design meets code
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=177&height=34&lines=%3E+CRAFT_" alt="Craft"/>
 
 <sub>The side of me that sweats the details. I started in graphic design, and it still shows.</sub>
 
@@ -187,9 +214,9 @@ A tiny **domain-specific language** for automation, written so a non-engineer ca
 </tr>
 </table>
 
-<br/>
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
-## ✦ More builds
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=265&height=34&lines=%3E+MORE+BUILDS_" alt="More builds"/>
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
@@ -201,9 +228,9 @@ A tiny **domain-specific language** for automation, written so a non-engineer ca
 | ✅ [**Task App**](https://github.com/s17anushka/taskapp) | A CRUD task manager with priorities. | `JavaScript` |
 | 🎫 [**Help Desk Management**](https://github.com/s17anushka/HelpDeskManagement) | A help-desk management app. | `C#` |
 
-<br/>
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
-## ✦ Toolbox
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=207&height=34&lines=%3E+TOOLBOX_" alt="Toolbox"/>
 
 <div align="center">
 
@@ -215,18 +242,18 @@ A tiny **domain-specific language** for automation, written so a non-engineer ca
 
 <br/>
 
-![Claude API](https://img.shields.io/badge/Claude_API-FF5C9A?style=flat-square&labelColor=0D1319)
-![Gemini API](https://img.shields.io/badge/Gemini_API-7C5CFF?style=flat-square&labelColor=0D1319)
-![MCP](https://img.shields.io/badge/MCP-2FA8F2?style=flat-square&labelColor=0D1319)
-![Groq](https://img.shields.io/badge/Groq-12B3A0?style=flat-square&labelColor=0D1319)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-FFC83D?style=flat-square&labelColor=0D1319&logoColor=0D1319)
-![Gemma](https://img.shields.io/badge/Gemma_4-FF8A4C?style=flat-square&labelColor=0D1319)
+![Claude API](https://img.shields.io/badge/Claude_API-3DDC84?style=flat-square&labelColor=0B0F14)
+![Gemini API](https://img.shields.io/badge/Gemini_API-2FA8F2?style=flat-square&labelColor=0B0F14)
+![MCP](https://img.shields.io/badge/MCP-FFC83D?style=flat-square&labelColor=0B0F14&logoColor=0B0F14)
+![Groq](https://img.shields.io/badge/Groq-3DDC84?style=flat-square&labelColor=0B0F14)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-2FA8F2?style=flat-square&labelColor=0B0F14)
+![Gemma](https://img.shields.io/badge/Gemma_4-FFC83D?style=flat-square&labelColor=0B0F14)
+
+🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩
 
 </div>
 
-<br/>
-
-## ✦ How I work
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=251&height=34&lines=%3E+HOW+I+WORK_" alt="How I work"/>
 
 <table>
 <tr>
@@ -254,9 +281,9 @@ Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather 
 </tr>
 </table>
 
-<br/>
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
-## ✦ 2026 build log
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=309&height=34&lines=%3E+BUILD+LOG+2026_" alt="Build log 2026"/>
 
 <sub>Last active, by month. Plenty of shipping, and I'm not slowing down.</sub>
 
@@ -270,33 +297,25 @@ Auth, validation, atomic writes, safety checks. Fun demos break, and I'd rather 
 | **Nov** | Tripwire |
 | **Dec** | Milap |
 
-<br/>
+<div align="center">🟩⬛🟩⬛🟨⬛🟩⬛🟩⬛🟨⬛🟩⬛🟩</div>
 
-## ✦ The numbers
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=s17anushka&show_icons=true&hide_border=true&bg_color=0D1319&title_color=FF5C9A&icon_color=FFC83D&text_color=C9D1D9&ring_color=7C5CFF" height="165" alt="GitHub stats"/>
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=s17anushka&layout=compact&hide_border=true&bg_color=0D1319&title_color=FF5C9A&text_color=C9D1D9" height="165" alt="Top languages"/>
-
-<br/>
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=s17anushka&hide_border=true&background=0D1319&ring=FF5C9A&fire=FFC83D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5C9A&sideLabels=7C5CFF&dates=8B949E&stroke=1F2A37)](https://git.io/streak-stats)
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=s17anushka&bg_color=0D1319&color=C9D1D9&line=7C5CFF&point=FFC83D&area=true&area_color=FF5C9A&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2200&pause=100000&repeat=false&color=3DDC84&center=false&vCenter=true&width=221&height=34&lines=%3E+ACTIVITY_" alt="Activity"/>
 
 <div align="center">
 
-### Let's build something worth opening.
+<img src="https://ghchart.rshah.org/3DDC84/s17anushka" alt="Contribution chart" width="100%"/>
 
-[![Email me](https://img.shields.io/badge/Say_hello-m9anushka%40gmail.com-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1319)](mailto:m9anushka@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-2FA8F2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1319)](https://linkedin.com/in/anushka-s-640662291)
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC83D,50:FF5C9A,100:7C5CFF&height=110&section=footer" width="100%" alt=""/>
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=s17anushka&bg_color=0B0F14&color=C9D1D9&line=3DDC84&point=FFC83D&area=true&area_color=3DDC84&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=2200&pause=100000&repeat=false&color=FFC83D&center=true&vCenter=true&width=640&height=34&lines=LET%27S+BUILD+SOMETHING+WORTH+OPENING." alt="Let's build something worth opening."/>
+
+[![Say hello](https://img.shields.io/badge/Say_hello-m9anushka%40gmail.com-3DDC84?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0F14)](mailto:m9anushka@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on-LinkedIn-2FA8F2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0F14)](https://linkedin.com/in/anushka-s-640662291)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,100:3DDC84&height=100&section=footer" width="100%" alt=""/>
 
 </div>
